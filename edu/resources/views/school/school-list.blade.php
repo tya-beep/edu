@@ -125,9 +125,9 @@
                         <tr>
                             <th>School Code</th>
                             <th>School Name</th>
-                            <th class="text-center">👨‍🏫</th>
-                            <th class="text-center">📊</th>
-                            <th class="text-center">🎯</th>
+                            <th class="text-center"><span data-bs-toggle="tooltip" data-bs-placement="top" title="Total Teachers" aria-label="Total Teachers" tabindex="0" style="cursor:help;">👨‍🏫</span></th>
+                            <th class="text-center"><span data-bs-toggle="tooltip" data-bs-placement="top" title="Capacity" aria-label="Capacity" tabindex="0" style="cursor:help;">📊</span></th>
+                            <th class="text-center"><span data-bs-toggle="tooltip" data-bs-placement="top" title="Vacancy" aria-label="Vacancy" tabindex="0" style="cursor:help;">🎯</span></th>
                             <th class="text-center">Actions</th>
                         </tr>
                     </thead>
